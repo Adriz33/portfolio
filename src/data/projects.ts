@@ -27,8 +27,8 @@ export const projects: Project[] = [
     context: "Proyecto personal · Negocio",
     problem: "Lavandería industrial sin presencia online.",
     role: "Diseñé y desarrollé la web completa: servicios, horario, ubicación y contacto directo por WhatsApp, teléfono y email.",
-    tech: ["Astro", "Tailwind", "JavaScript", "HTML", "CSS"],
-    url: "https://lavanderia-gomez.vercel.app/",
+    tech: ["Astro", "JavaScript", "HTML", "CSS"],
+    url: "https://lavanderiagomez.es/",
     image: lavanderia,
   },
 ];
